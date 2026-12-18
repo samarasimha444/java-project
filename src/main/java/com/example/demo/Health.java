@@ -4,11 +4,10 @@ import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.RestController;
 
 @RestController
-public class HelloController {
+public class HealthController {
 
-    @GetMapping("/")
-    public String hello() {
-        return "Hello from Spring Boot running on EC2";
+    @GetMapping("/health")
+    public String health() {
+        return "UP";
     }
-
 }
